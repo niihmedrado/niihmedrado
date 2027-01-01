@@ -7,7 +7,7 @@ Este espaço reúne meus projetos pessoais, experiências e descobertas ao longo
 ## Desenvolvendo conhecimentos na área tecnologica
 
 ### Atualmente estudando
-- Google Sheets, Excel
+- Google Sheets, Microsoft Excel
 - Python
 - GitHub
 - Análise de Dados e Ciência de dados
