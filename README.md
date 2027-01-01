@@ -1,12 +1,17 @@
 # Olá 👋
 ## Meu nome é Nívea
-### Desenvolvendo conhecimentos na área tecnologica
+### Sobre mim
+Gosto de explorar diferentes áreas do conhecimento, desenvolver novas habilidades e transformar curiosidades em aprendizado.
+Este espaço reúne meus projetos pessoais, experiências e descobertas ao longo dessa jornada.
 
-## Atualmente estudando
+## Desenvolvendo conhecimentos na área tecnologica
+
+### Atualmente estudando
 - Google Sheets, Excel
 - Python
 - GitHub
 - Análise de Dados e Ciência de dados
+- Inglês
 
 ### Objetivos
 - Aprimorar habilidades
