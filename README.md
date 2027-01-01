@@ -1,4 +1,16 @@
-## Hi there 👋
+# Olá 👋
+## Meu nome é Nívea
+### Desenvolvendo conhecimentos na área tecnologica
+
+## Atualmente estudando
+- Google Sheets, Excel
+- Python
+- GitHub
+- Análise de Dados e Ciência de dados
+
+### Objetivos
+- Aprimorar habilidades
+- Aprender novas tecnologias
 
 <!--
 **niihmedrado/niihmedrado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
