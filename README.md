@@ -10,7 +10,8 @@ Este espaço reúne meus projetos pessoais, experiências e descobertas ao longo
 - Google Sheets, Microsoft Excel
 - Python
 - GitHub
-- Análise de Dados e Ciência de dados
+- Análise de Dados
+- Ciência de dados
 - Inglês
 
 ### Objetivos
